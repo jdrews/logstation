@@ -7,7 +7,7 @@ require (
 	github.com/fatih/color v1.19.0
 	github.com/gorilla/websocket v1.5.3
 	github.com/jdrews/go-tailer v1.3.0
-	github.com/labstack/echo/v5 v5.4.4
+	github.com/labstack/echo/v5 v5.4.7
 	github.com/sirupsen/logrus v1.10.2
 	github.com/spf13/viper v1.21.0
 )
