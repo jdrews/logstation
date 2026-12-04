@@ -13,7 +13,7 @@
     "react-virtuoso": "^4.18.20",
     "reconnecting-websocket": "^4.4.0",
     "safe-regex2": "^5.1.2",
-    "tailwind-merge": "^3.5.0"
+    "tailwind-merge": "^3.7.2"
   },
   "devDependencies": {
     "@parcel/packager-raw-url": "^2.16.4",
